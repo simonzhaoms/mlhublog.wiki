@@ -1,0 +1,2 @@
+* [Azure Machine Learning Templates](https://github.com/MicrosoftDocs/azure-docs/tree/master/markdown%20templates/aml-templates)
+* [Azure Markdown Templates](https://github.com/MicrosoftDocs/azure-docs/tree/master/markdown%20templates)
